@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College FAQ Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="chat-app">
+    <header class="header">
+      <div class="logo" aria-hidden="true">🎓</div>
+      <div>
+        <h1>College FAQ</h1>
+        <p>Your campus assistant</p>
+      </div>
+      <span class="status"><span aria-hidden="true"></span> Online</span>
+    </header>
+
+    <section class="chat" id="chat" aria-live="polite" aria-label="Chat messages">
+      <div class="message bot">
+        <div class="avatar" aria-hidden="true">🎓</div>
+        <div class="bubble">
+          Hi! Ask me about admissions, fees, courses, college timings, or facilities.
+        </div>
+      </div>
+
+      <div class="suggestions" id="suggestions" aria-label="Suggested questions">
+        <button type="button" data-question="What are the college timings?">College timings</button>
+        <button type="button" data-question="How can I apply for admission?">Admissions</button>
+        <button type="button" data-question="What facilities are available?">Facilities</button>
+      </div>
+    </section>
+
+    <form class="composer" id="chat-form">
+      <label class="sr-only" for="user-input">Type your question</label>
+      <input
+        id="user-input"
+        name="question"
+        type="text"
+        placeholder="Type your question..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit" aria-label="Send question">➤</button>
+    </form>
+
+    <footer>College FAQ Assistant</footer>
+  </main>
+</body>
+</html>
